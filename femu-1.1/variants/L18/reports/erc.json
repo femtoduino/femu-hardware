@@ -1,0 +1,2050 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-21T17:29:55",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/684510d3-d0f1-4569-86d3-4a7dcd2e3e6f",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR01 Hidden pin 1 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 31.75,
+                                "y": 72.39
+                            },
+                            "uuid": "4d0493f9-ba37-4e1c-a1c3-aec57c5afed2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 10 [VDET_1, Input, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 66.04
+                            },
+                            "uuid": "f4fe7b9d-9ec1-45de-baef-c71792167089"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 10 [VDET_1, Input, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 66.04
+                            },
+                            "uuid": "f4fe7b9d-9ec1-45de-baef-c71792167089"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 11 [VDET_2, Input, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 68.58
+                            },
+                            "uuid": "8853cadb-583a-432a-a588-4617b0f48b75"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 11 [VDET_2, Input, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 68.58
+                            },
+                            "uuid": "8853cadb-583a-432a-a588-4617b0f48b75"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 44 [XTAL_N, Output, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 76.2
+                            },
+                            "uuid": "9931ac19-7eab-42bf-b23f-c5b72ddaf268"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 12 [32K_XP, Bidirectional, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 86.36
+                            },
+                            "uuid": "e7c95906-0ce1-4128-9ffd-5bb6a3d18cb9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 13 [32K_XN, Bidirectional, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 88.9
+                            },
+                            "uuid": "4664e310-1ec9-427b-a3f0-218ad8ae2015"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 18 [MTDI, Bidirectional, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 91.44
+                            },
+                            "uuid": "52919085-8011-4d1f-96da-eeb3895e710c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 17 [MTMS, Bidirectional, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 93.98
+                            },
+                            "uuid": "e9df1750-1ff5-4ba9-94f0-6a1d1a515a18"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 20 [MTCK, Bidirectional, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 96.52
+                            },
+                            "uuid": "d7ebc769-8e4f-4794-a836-1710dc6d27fd"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 21 [MTDO, Bidirectional, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 99.06
+                            },
+                            "uuid": "7ca6756e-15d1-4a22-9a6e-853bd289990a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 32 [SD_DATA_0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 101.6
+                            },
+                            "uuid": "61335ac7-02da-4831-b2c4-9972c5b926c4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 33 [SD_DATA_1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 104.14
+                            },
+                            "uuid": "63a255f8-6dd9-4915-b190-8dbf37fbf4e5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 28 [SD_DATA_2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 106.68
+                            },
+                            "uuid": "2a9dc985-df6d-4d72-84ad-ef7a34c312b8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 29 [SD_DATA_3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 109.22
+                            },
+                            "uuid": "edaa48f0-edde-4239-ae92-4e7a7fce0555"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 30 [SD_CMD, Bidirectional, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 116.84
+                            },
+                            "uuid": "4a714209-a83c-4fa9-9b2c-3b264eddd6f7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 31 [SD_CLK, Bidirectional, Clock]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 119.38
+                            },
+                            "uuid": "23a611f7-94c2-45ea-8183-03b3a1b94934"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 3 [VDD3P3, Power input, Line]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 38.1
+                            },
+                            "uuid": "b9a3dc0c-877b-4ba8-8dfb-1bda21d2f073"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 26 [VDD_SDIO, Power input, Line]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 40.64
+                            },
+                            "uuid": "fd28865a-bb56-4a03-8b6e-ab22462e11bc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 26 [VDD_SDIO, Power input, Line]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 40.64
+                            },
+                            "uuid": "fd28865a-bb56-4a03-8b6e-ab22462e11bc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 22 [GPIO2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 86.36
+                            },
+                            "uuid": "286db3c0-bbc8-4743-b56e-233075c49034"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 25 [GPIO16, Bidirectional, Line]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 93.98
+                            },
+                            "uuid": "b9871e96-55b6-4b4b-b6b2-4620eb0a1eb9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 27 [GPIO17, Bidirectional, Line]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 96.52
+                            },
+                            "uuid": "ef43ef20-221e-4a95-a2cf-215ccf3adf4a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 35 [GPIO18, Bidirectional, Line]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 99.06
+                            },
+                            "uuid": "20c638f2-bb08-40a2-a67f-f0862de2a9f2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 38 [GPIO19, Bidirectional, Line]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 101.6
+                            },
+                            "uuid": "91a9f695-8df5-4026-adc1-9af468ffabb3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 42 [GPIO21, Bidirectional, Line]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 104.14
+                            },
+                            "uuid": "6f0433fc-021c-4897-8b33-e319b8e21ad7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 39 [GPIO22, Bidirectional, Line]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 106.68
+                            },
+                            "uuid": "d6085c50-9389-4de1-9df8-1312c5781449"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 36 [GPIO23, Bidirectional, Line]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 109.22
+                            },
+                            "uuid": "8f03da0e-f2f9-46cc-80df-ded183832be7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 14 [GPIO25, Bidirectional, Line]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 111.76
+                            },
+                            "uuid": "2e973586-0749-4fd2-9f9e-b36b814c3f45"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 15 [GPIO26, Bidirectional, Line]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 114.3
+                            },
+                            "uuid": "0f19d934-370a-4ba8-a8e8-271e33dd5cce"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Label not connected",
+                    "items": [
+                        {
+                            "description": "Label 'VCC_UART'",
+                            "pos": {
+                                "x": 212.09,
+                                "y": 85.09
+                            },
+                            "uuid": "eef75f3d-fc85-4734-81ca-6209b830ff7b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 6 [~{CTS}, Input, Line]",
+                            "pos": {
+                                "x": 232.41,
+                                "y": 52.07
+                            },
+                            "uuid": "d9633e14-cb3f-4a4a-8f7c-fff27eafb392"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 6 [~{CTS}, Input, Line]",
+                            "pos": {
+                                "x": 232.41,
+                                "y": 52.07
+                            },
+                            "uuid": "d9633e14-cb3f-4a4a-8f7c-fff27eafb392"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 4 [~{DSR}, Input, Line]",
+                            "pos": {
+                                "x": 237.49,
+                                "y": 52.07
+                            },
+                            "uuid": "2c5a740c-a24a-4922-82f7-f0c7770a9adb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 4 [~{DSR}, Input, Line]",
+                            "pos": {
+                                "x": 237.49,
+                                "y": 52.07
+                            },
+                            "uuid": "2c5a740c-a24a-4922-82f7-f0c7770a9adb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 5 [~{DCD}, Input, Line]",
+                            "pos": {
+                                "x": 240.03,
+                                "y": 52.07
+                            },
+                            "uuid": "0c683521-1701-4bdc-9851-44d464ff5bd4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 5 [~{DCD}, Input, Line]",
+                            "pos": {
+                                "x": 240.03,
+                                "y": 52.07
+                            },
+                            "uuid": "0c683521-1701-4bdc-9851-44d464ff5bd4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 2 [~{RI}, Input, Line]",
+                            "pos": {
+                                "x": 242.57,
+                                "y": 52.07
+                            },
+                            "uuid": "276b2ae5-099c-4343-a215-9013f95b55c6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 2 [~{RI}, Input, Line]",
+                            "pos": {
+                                "x": 242.57,
+                                "y": 52.07
+                            },
+                            "uuid": "276b2ae5-099c-4343-a215-9013f95b55c6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 15 [CBUS0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 247.65,
+                                "y": 52.07
+                            },
+                            "uuid": "9d118440-201b-4bbf-8584-ce2593637b1a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 14 [CBUS1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 250.19,
+                                "y": 52.07
+                            },
+                            "uuid": "3a085a79-a82d-468c-9756-82b92b771ddf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0101 Hidden pin 1 [+5V, Power input, Line]",
+                            "pos": {
+                                "x": 251.46,
+                                "y": 125.73
+                            },
+                            "uuid": "0cf7d8f8-94a3-471f-b43f-be9f0f5ca9d5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 7 [CBUS2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 252.73,
+                                "y": 52.07
+                            },
+                            "uuid": "abff2e4f-71a6-486a-95d1-6aa1e1572185"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 16 [CBUS3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 255.27,
+                                "y": 52.07
+                            },
+                            "uuid": "8871a39d-74d9-484d-968f-b84f09a0e655"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Symbol '+3.3V-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0114 [+3.3V-power]",
+                            "pos": {
+                                "x": 16.51,
+                                "y": 43.18
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600829a5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C12 [C_Small-Device]",
+                            "pos": {
+                                "x": 16.51,
+                                "y": 50.8
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060070ee7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+3.3V-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0104 [+3.3V-power]",
+                            "pos": {
+                                "x": 19.05,
+                                "y": 185.42
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff45510"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'LRTB_R48G' doesn't match copy in library '2020-12-25_05-18-44'",
+                    "items": [
+                        {
+                            "description": "Symbol LED1 [LRTB_R48G]",
+                            "pos": {
+                                "x": 24.13,
+                                "y": 180.34
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff3311b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Pins of type Unspecified and Power input are connected",
+                    "items": [
+                        {
+                            "description": "Symbol LED1 Pin 1 [1, Unspecified, Line]",
+                            "pos": {
+                                "x": 24.13,
+                                "y": 180.34
+                            },
+                            "uuid": "89b32897-2d04-4789-a883-66038f5832be"
+                        },
+                        {
+                            "description": "Symbol #PWR0104 Hidden pin 1 [+3V3, Power input, Line]",
+                            "pos": {
+                                "x": 19.05,
+                                "y": 185.42
+                            },
+                            "uuid": "0078d337-c26e-4332-a90f-c403bf2bb480"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Symbol 'W3008' doesn't match copy in library 'W3008'",
+                    "items": [
+                        {
+                            "description": "Symbol ANT1 [W3008]",
+                            "pos": {
+                                "x": 29.21,
+                                "y": 83.82
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff30746"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR01 [GND-power]",
+                            "pos": {
+                                "x": 31.75,
+                                "y": 72.39
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff474fa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C28 [C_Small-Device]",
+                            "pos": {
+                                "x": 36.83,
+                                "y": 88.9
+                            },
+                            "uuid": "99cb93f1-30a2-5e00-a6ee-40c673181668"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0901 [GND-power]",
+                            "pos": {
+                                "x": 36.83,
+                                "y": 92.71
+                            },
+                            "uuid": "c4732a86-1a93-5560-b11e-f893bc641808"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'ECS-TXO-2016-33-400-TR' doesn't match copy in library 'ECS-TXO-2016-33-400-TR'",
+                    "items": [
+                        {
+                            "description": "Symbol Y1 [ECS-TXO-2016-33-400-TR]",
+                            "pos": {
+                                "x": 40.64,
+                                "y": 50.8
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff42e23"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R_Small_US-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol R9 [R_Small_US-Device]",
+                            "pos": {
+                                "x": 41.91,
+                                "y": 83.82
+                            },
+                            "uuid": "3498b977-4388-5e4a-8ba7-79256b403fe2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C27 [C_Small-Device]",
+                            "pos": {
+                                "x": 46.99,
+                                "y": 88.9
+                            },
+                            "uuid": "fc4871a6-2a9e-5ae8-8715-f6a24b0ee3f0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0902 [GND-power]",
+                            "pos": {
+                                "x": 46.99,
+                                "y": 92.71
+                            },
+                            "uuid": "7d8feb8d-8a2a-58a8-8e2e-25d225c9e856"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C2 [C_Small-Device]",
+                            "pos": {
+                                "x": 52.07,
+                                "y": 88.9
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff440fa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR03 [GND-power]",
+                            "pos": {
+                                "x": 52.07,
+                                "y": 92.71
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff46d57"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0122 [GND-power]",
+                            "pos": {
+                                "x": 54.61,
+                                "y": 30.48
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006032215d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+3.3V-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0121 [+3.3V-power]",
+                            "pos": {
+                                "x": 54.61,
+                                "y": 34.29
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060320fbe"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C3 [C_Small-Device]",
+                            "pos": {
+                                "x": 58.42,
+                                "y": 83.82
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff42b8a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C25 [C_Small-Device]",
+                            "pos": {
+                                "x": 59.69,
+                                "y": 30.48
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060302856"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR04 [GND-power]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 64.77
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff3b472"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'L-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol L1 [L-Device]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 90.17
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff415c3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0105 [GND-power]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 96.52
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff53c68"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R_Small_US-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol R4 [R_Small_US-Device]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 172.72
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060045799"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol LED1 Pin 4 [4, Unspecified, Line]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 180.34
+                            },
+                            "uuid": "6455b508-5d95-42fd-a17c-3ad79be2dce5"
+                        },
+                        {
+                            "description": "Symbol R4 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 175.26
+                            },
+                            "uuid": "631c8347-38a5-49fe-acba-c01d28f0cc6b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol LED1 Pin 3 [3, Unspecified, Line]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 182.88
+                            },
+                            "uuid": "0b57a274-a9e7-461e-82ce-8a388e647e17"
+                        },
+                        {
+                            "description": "Symbol R5 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 67.31,
+                                "y": 166.37
+                            },
+                            "uuid": "6b021f08-5a8b-4c7f-9198-8a7cf1116111"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Unspecified and Passive are connected",
+                    "items": [
+                        {
+                            "description": "Symbol LED1 Pin 2 [2, Unspecified, Line]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 185.42
+                            },
+                            "uuid": "2b2dd400-2f56-41fe-90e8-2906948c2d0a"
+                        },
+                        {
+                            "description": "Symbol R6 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 69.85,
+                                "y": 157.48
+                            },
+                            "uuid": "f8a21a54-fd39-48c5-90c0-3f00266ddbe9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Symbol 'R_Small_US-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol R7 [R_Small_US-Device]",
+                            "pos": {
+                                "x": 66.04,
+                                "y": 34.29
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000602f25f1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R_Small_US-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol R5 [R_Small_US-Device]",
+                            "pos": {
+                                "x": 67.31,
+                                "y": 163.83
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060046011"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R_Small_US-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol R6 [R_Small_US-Device]",
+                            "pos": {
+                                "x": 69.85,
+                                "y": 154.94
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006004626e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R_Small_US-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol R8 [R_Small_US-Device]",
+                            "pos": {
+                                "x": 71.12,
+                                "y": 72.39
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006038149b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0123 [GND-power]",
+                            "pos": {
+                                "x": 73.66,
+                                "y": 67.31
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000603ba05f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [C_Small-Device]",
+                            "pos": {
+                                "x": 81.28,
+                                "y": 58.42
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006034f4de"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C13 [C_Small-Device]",
+                            "pos": {
+                                "x": 81.28,
+                                "y": 67.31
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006037f57e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C19 [C_Small-Device]",
+                            "pos": {
+                                "x": 85.09,
+                                "y": 72.39
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060380410"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C20 [C_Small-Device]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 50.8
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006034eca2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C10 [C_Small-Device]",
+                            "pos": {
+                                "x": 88.9,
+                                "y": 181.61
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ffeb91a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR010 [GND-power]",
+                            "pos": {
+                                "x": 88.9,
+                                "y": 186.69
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005fff2cc7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+5V-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0102 [+5V-power]",
+                            "pos": {
+                                "x": 100.33,
+                                "y": 180.34
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff42565"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+3.3V-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0103 [+3.3V-power]",
+                            "pos": {
+                                "x": 106.68,
+                                "y": 177.8
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff44056"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C11 [C_Small-Device]",
+                            "pos": {
+                                "x": 113.03,
+                                "y": 181.61
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ffec44a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR011 [GND-power]",
+                            "pos": {
+                                "x": 113.03,
+                                "y": 186.69
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005fff2854"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'ESP32-D2WD' doesn't match copy in library 'ESP32-D2WD'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [ESP32-D2WD]",
+                            "pos": {
+                                "x": 116.84,
+                                "y": 81.28
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff2c2ee"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'LDO' doesn't match copy in library 'BGA4C40P2X2_84X84X60N'",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [LDO]",
+                            "pos": {
+                                "x": 119.38,
+                                "y": 168.91
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff46a39"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR06 [GND-power]",
+                            "pos": {
+                                "x": 128.27,
+                                "y": 173.99
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff37c8d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR07 [GND-power]",
+                            "pos": {
+                                "x": 142.24,
+                                "y": 127.0
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff377cf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR? [GND-power]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 24.13
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ffe2969"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C26 [C_Small-Device]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 29.21
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff6adf0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'L-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol L2 [L-Device]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 38.1
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff69783"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+3.3V-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0116 [+3.3V-power]",
+                            "pos": {
+                                "x": 153.67,
+                                "y": 50.8
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006014aae0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+3.3V-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0119 [+3.3V-power]",
+                            "pos": {
+                                "x": 153.67,
+                                "y": 63.5
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000601a2bc4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+3.3V-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0117 [+3.3V-power]",
+                            "pos": {
+                                "x": 154.94,
+                                "y": 17.78
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060179583"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C14 [C_Small-Device]",
+                            "pos": {
+                                "x": 156.21,
+                                "y": 48.26
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006012e194"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C15 [C_Small-Device]",
+                            "pos": {
+                                "x": 157.48,
+                                "y": 24.13
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060177110"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C16 [C_Small-Device]",
+                            "pos": {
+                                "x": 157.48,
+                                "y": 29.21
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060178742"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C24 [C_Small-Device]",
+                            "pos": {
+                                "x": 157.48,
+                                "y": 35.56
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006020375a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C17 [C_Small-Device]",
+                            "pos": {
+                                "x": 160.02,
+                                "y": 60.96
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060197077"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0118 [GND-power]",
+                            "pos": {
+                                "x": 161.29,
+                                "y": 17.78
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060188f1c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C18 [C_Small-Device]",
+                            "pos": {
+                                "x": 162.56,
+                                "y": 44.45
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006014bb5e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C21 [C_Small-Device]",
+                            "pos": {
+                                "x": 166.37,
+                                "y": 58.42
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060194b4d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C22 [C_Small-Device]",
+                            "pos": {
+                                "x": 168.91,
+                                "y": 41.91
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006014cdd9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0120 [GND-power]",
+                            "pos": {
+                                "x": 170.18,
+                                "y": 63.5
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000601f57ec"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C23 [C_Small-Device]",
+                            "pos": {
+                                "x": 175.26,
+                                "y": 39.37
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000601530a7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0115 [GND-power]",
+                            "pos": {
+                                "x": 180.34,
+                                "y": 50.8
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060146123"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+5V-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0109 [+5V-power]",
+                            "pos": {
+                                "x": 195.58,
+                                "y": 72.39
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff82ec0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0112 [GND-power]",
+                            "pos": {
+                                "x": 198.12,
+                                "y": 55.88
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ffcd138"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C4 [C_Small-Device]",
+                            "pos": {
+                                "x": 198.12,
+                                "y": 67.31
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff821ca"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+3.3V-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0111 [+3.3V-power]",
+                            "pos": {
+                                "x": 199.39,
+                                "y": 81.28
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff8aa11"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0110 [GND-power]",
+                            "pos": {
+                                "x": 199.39,
+                                "y": 91.44
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff88f1d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0113 [GND-power]",
+                            "pos": {
+                                "x": 204.47,
+                                "y": 55.88
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ffcd6a0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C5 [C_Small-Device]",
+                            "pos": {
+                                "x": 204.47,
+                                "y": 62.23
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff81bef"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R_Small_US-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol R1 [R_Small_US-Device]",
+                            "pos": {
+                                "x": 204.47,
+                                "y": 81.28
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff8f572"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C6 [C_Small-Device]",
+                            "pos": {
+                                "x": 204.47,
+                                "y": 91.44
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff82a2b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 10.16 mm",
+                            "pos": {
+                                "x": 222.25,
+                                "y": 123.19
+                            },
+                            "uuid": "be695f9f-3621-4c2d-a052-18d5141c7847"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR09 [GND-power]",
+                            "pos": {
+                                "x": 214.63,
+                                "y": 125.73
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff38dca"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R_Small_US-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol R2 [R_Small_US-Device]",
+                            "pos": {
+                                "x": 224.79,
+                                "y": 123.19
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff51a9f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'USB-A-INSERT' doesn't match copy in library 'bomu-usb-a-insert'",
+                    "items": [
+                        {
+                            "description": "Symbol USB1 [USB-A-INSERT]",
+                            "pos": {
+                                "x": 227.33,
+                                "y": 128.27
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff310f6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0107 [GND-power]",
+                            "pos": {
+                                "x": 232.41,
+                                "y": 109.22
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff6fc85"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C7 [C_Small-Device]",
+                            "pos": {
+                                "x": 232.41,
+                                "y": 120.65
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff539b0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0108 [GND-power]",
+                            "pos": {
+                                "x": 234.95,
+                                "y": 106.68
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff715a2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C8 [C_Small-Device]",
+                            "pos": {
+                                "x": 234.95,
+                                "y": 114.3
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff5e99e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'FT231XQ-Interface_USB' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [FT231XQ-Interface_USB]",
+                            "pos": {
+                                "x": 240.03,
+                                "y": 69.85
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff3bfab"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R_Small_US-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol R3 [R_Small_US-Device]",
+                            "pos": {
+                                "x": 241.3,
+                                "y": 123.19
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff528d1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small-Device' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol C9 [C_Small-Device]",
+                            "pos": {
+                                "x": 247.65,
+                                "y": 133.35
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff533f5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0106 [GND-power]",
+                            "pos": {
+                                "x": 247.65,
+                                "y": 139.7
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff686f2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+5V-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0101 [+5V-power]",
+                            "pos": {
+                                "x": 251.46,
+                                "y": 125.73
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff41024"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 10.16 mm",
+                            "pos": {
+                                "x": 243.84,
+                                "y": 123.19
+                            },
+                            "uuid": "f21b93a1-1de6-471c-8eaf-a358a3735d29"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Symbol 'GND-power' doesn't match copy in library 'femu-rescue'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR08 [GND-power]",
+                            "pos": {
+                                "x": 271.78,
+                                "y": 69.85
+                            },
+                            "uuid": "00000000-0000-0000-0000-00005ff3a26c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        }
+    ],
+    "source": "femu.kicad_sch"
+}

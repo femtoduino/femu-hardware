@@ -1,0 +1,4622 @@
+(export
+	(version "E")
+	(design
+		(source "femu-1.1/kicad/femu.kicad_sch")
+		(date "2026-12-21T14:00:37")
+		(tool "Eeschema 10.0.7")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "femu.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "ANT1")
+			(value "W3008")
+			(footprint "ANTENNA_W3008")
+			(fields
+				(field
+					(name "STANDARD") "Manufacturer recommendations")
+				(field
+					(name "MANUFACTURER") "PulseLarsen Antennas")
+				(field
+					(name "Footprint") "ANTENNA_W3008")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "W3008")
+				(part "W3008")
+				(description "")
+			)
+			(property
+				(name "STANDARD")
+				(value "Manufacturer recommendations")
+			)
+			(property
+				(name "MANUFACTURER")
+				(value "PulseLarsen Antennas")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff30746")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "FEED")
+						)
+						(pin
+							(num "G1")
+						)
+						(pin
+							(num "G2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1")
+			(value "270PF")
+			(footprint "Capacitor_SMD:C_01005_0402Metric")
+			(fields
+				(field
+					(name "MP") "GRM022R71C271KE14L")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_01005_0402Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "GRM022R71C271KE14L")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00006034f4de")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "C_Small")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff440fa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "C_Small")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff42b8a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "0.22uF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(fields
+				(field
+					(name "MP") "CL03A224KP3NNNC")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "CL03A224KP3NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff821ca")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "4.7uF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(fields
+				(field
+					(name "MP") "GRM035R60J475ME15D")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "GRM035R60J475ME15D")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff81bef")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "0.22uF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(fields
+				(field
+					(name "MP") "CL03A224KP3NNNC")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "CL03A224KP3NNNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff82a2b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C7")
+			(value "47pF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(fields
+				(field
+					(name "MP") "CC0201JRNPO8BN470")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "CC0201JRNPO8BN470")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff539b0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C8")
+			(value "47pF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(fields
+				(field
+					(name "MP") "CC0201JRNPO8BN470")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "CC0201JRNPO8BN470")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff5e99e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C9")
+			(value "10nF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(fields
+				(field
+					(name "MP") "CC0201KRX7R8BB103")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "CC0201KRX7R8BB103")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff533f5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C10")
+			(value "2.2uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MP") "C1005X5R1A225K050BC")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "C1005X5R1A225K050BC")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ffeb91a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C11")
+			(value "2.2uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MP") "C1005X5R1A225K050BC")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "C1005X5R1A225K050BC")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ffec44a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C12")
+			(value "0.1uF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(fields
+				(field
+					(name "MPN") "CL21B104KBFNNNG")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MPN")
+				(value "CL21B104KBFNNNG")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000060070ee7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C13")
+			(value "10nF")
+			(footprint "Capacitor_SMD:C_01005_0402Metric")
+			(fields
+				(field
+					(name "MP") "GRM022R60J103JE19L")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_01005_0402Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "GRM022R60J103JE19L")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00006037f57e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C14")
+			(value "0.22uF")
+			(footprint "Capacitor_SMD:C_01005_0402Metric")
+			(fields
+				(field
+					(name "MP") "GRM022R60J224KE14L")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_01005_0402Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "GRM022R60J224KE14L")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00006012e194")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C15")
+			(value "2.2uF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(fields
+				(field
+					(name "MP") "CL03A225MP3CRNC")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "CL03A225MP3CRNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000060177110")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C16")
+			(value "100pF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(fields
+				(field
+					(name "MP") "0201YC101KAT2A")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "0201YC101KAT2A")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000060178742")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C17")
+			(value "0.22uF")
+			(footprint "Capacitor_SMD:C_01005_0402Metric")
+			(fields
+				(field
+					(name "MP") "GRM022R60J224KE14L")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_01005_0402Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "GRM022R60J224KE14L")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000060197077")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C18")
+			(value "22uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MP") "04026D226MAT2A")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "04026D226MAT2A")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00006014bb5e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C19")
+			(value "3.3nF")
+			(footprint "Capacitor_SMD:C_01005_0402Metric")
+			(fields
+				(field
+					(name "MP") "GRM022R60J332ME19L")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_01005_0402Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "GRM022R60J332ME19L")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000060380410")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C20")
+			(value "270PF")
+			(footprint "Capacitor_SMD:C_01005_0402Metric")
+			(fields
+				(field
+					(name "MP") "GRM022R71C271KE14L")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_01005_0402Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "GRM022R71C271KE14L")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00006034eca2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C21")
+			(value "0.22uF")
+			(footprint "Capacitor_SMD:C_01005_0402Metric")
+			(fields
+				(field
+					(name "MP") "GRM022R60J224KE14L")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_01005_0402Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "GRM022R60J224KE14L")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000060194b4d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C22")
+			(value "22uF")
+			(footprint "Capacitor_SMD:C_0402_1005Metric")
+			(fields
+				(field
+					(name "MP") "04026D226MAT2A")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "04026D226MAT2A")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00006014cdd9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C23")
+			(value "2.2uF")
+			(footprint "Capacitor_SMD:C_0201_0603Metric")
+			(fields
+				(field
+					(name "MP") "CL03A225MP3CRNC")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "CL03A225MP3CRNC")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-0000601530a7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C24")
+			(value "0.22uF")
+			(footprint "Capacitor_SMD:C_01005_0402Metric")
+			(fields
+				(field
+					(name "MP") "GRM022R60J224KE14L")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_01005_0402Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "GRM022R60J224KE14L")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00006020375a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C25")
+			(value "0.22uF")
+			(footprint "Capacitor_SMD:C_01005_0402Metric")
+			(fields
+				(field
+					(name "MP") "GRM022R60J224KE14L")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_01005_0402Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "GRM022R60J224KE14L")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000060302856")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C26")
+			(value "DNP")
+			(footprint "Capacitor_SMD:C_01005_0402Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_01005_0402Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "C_Small-Device")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff6adf0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L1")
+			(value "L")
+			(footprint "Inductor_SMD:L_0201_0603Metric")
+			(fields
+				(field
+					(name "Footprint") "Inductor_SMD:L_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "L-Device")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Choke_* *Coil* Inductor_* L_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff415c3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L2")
+			(value "L")
+			(footprint "Inductor_SMD:L_01005_0402Metric")
+			(fields
+				(field
+					(name "MP") "LQP02HQ2N0B02L")
+				(field
+					(name "Footprint") "Inductor_SMD:L_01005_0402Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "L-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "LQP02HQ2N0B02L")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Choke_* *Coil* Inductor_* L_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff69783")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "LED1")
+			(value "LRTB_R48G")
+			(footprint "footprints:LRTB R48G")
+			(fields
+				(field
+					(name "Footprint") "footprints:LRTB R48G")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "2020-12-25_05-18-44")
+				(part "LRTB_R48G")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LRTB")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff3311b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "0")
+			(footprint "Resistor_SMD:R_0201_0603Metric")
+			(fields
+				(field
+					(name "MP") "RC0201JR-070RL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "R_Small_US-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "RC0201JR-070RL")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff8f572")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "27")
+			(footprint "Resistor_SMD:R_0201_0603Metric")
+			(fields
+				(field
+					(name "MP") "ERJ-1GNF27R0C")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "R_Small_US-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "ERJ-1GNF27R0C")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff51a9f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "27")
+			(footprint "Resistor_SMD:R_0201_0603Metric")
+			(fields
+				(field
+					(name "MP") "ERJ-1GNF27R0C")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0201_0603Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "R_Small_US-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "ERJ-1GNF27R0C")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff528d1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "270")
+			(footprint "Resistor_SMD:R_01005_0402Metric")
+			(fields
+				(field
+					(name "MP") "ERJ-XGNF2700Y")
+				(field
+					(name "Footprint") "Resistor_SMD:R_01005_0402Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "R_Small_US-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "ERJ-XGNF2700Y")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000060045799")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "270")
+			(footprint "Resistor_SMD:R_01005_0402Metric")
+			(fields
+				(field
+					(name "MP") "ERJ-XGNF2700Y")
+				(field
+					(name "Footprint") "Resistor_SMD:R_01005_0402Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "R_Small_US-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "ERJ-XGNF2700Y")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-000060046011")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "270")
+			(footprint "Resistor_SMD:R_01005_0402Metric")
+			(fields
+				(field
+					(name "MP") "ERJ-XGNF2700Y")
+				(field
+					(name "Footprint") "Resistor_SMD:R_01005_0402Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "R_Small_US-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "ERJ-XGNF2700Y")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00006004626e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "10K")
+			(footprint "Resistor_SMD:R_01005_0402Metric")
+			(fields
+				(field
+					(name "MP") "ERJ-XGNF1002Y")
+				(field
+					(name "Footprint") "Resistor_SMD:R_01005_0402Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "R_Small_US-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "ERJ-XGNF1002Y")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-0000602f25f1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "20K (5%)")
+			(footprint "Resistor_SMD:R_01005_0402Metric")
+			(fields
+				(field
+					(name "MP") "ERJ-XGNJ203Y")
+				(field
+					(name "Footprint") "Resistor_SMD:R_01005_0402Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "R_Small_US-Device")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "ERJ-XGNJ203Y")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00006038149b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "ESP32-D2WD")
+			(footprint "QFN35P500X500X90-49N")
+			(description "Smd Ic Esp32-D2wd, Dual Core Mcu")
+			(fields
+				(field
+					(name "PACKAGE") "VFQFN-48 Espressif Systems")
+				(field
+					(name "MF") "Espressif Systems")
+				(field
+					(name "STANDARD") "Manufacturer Recommendations")
+				(field
+					(name "PRICE") "None")
+				(field
+					(name "MP") "ESP32-D2WD")
+				(field
+					(name "PARTREV") "2.9")
+				(field
+					(name "AVAILABILITY") "Unavailable")
+				(field
+					(name "Footprint") "QFN35P500X500X90-49N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Smd Ic Esp32-D2wd, Dual Core Mcu")
+			)
+			(libsource
+				(lib "ESP32-D2WD")
+				(part "ESP32-D2WD")
+				(description "Smd Ic Esp32-D2wd, Dual Core Mcu")
+			)
+			(property
+				(name "PACKAGE")
+				(value "VFQFN-48 Espressif Systems")
+			)
+			(property
+				(name "MF")
+				(value "Espressif Systems")
+			)
+			(property
+				(name "STANDARD")
+				(value "Manufacturer Recommendations")
+			)
+			(property
+				(name "PRICE")
+				(value "None")
+			)
+			(property
+				(name "MP")
+				(value "ESP32-D2WD")
+			)
+			(property
+				(name "PARTREV")
+				(value "2.9")
+			)
+			(property
+				(name "AVAILABILITY")
+				(value "Unavailable")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff2c2ee")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "48")
+						)
+						(pin
+							(num "47")
+						)
+						(pin
+							(num "44")
+						)
+						(pin
+							(num "45")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "46")
+						)
+						(pin
+							(num "43")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "49")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "FT231XQ")
+			(footprint "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm")
+			(datasheet "http://www.ftdichip.com/Products/ICs/FT231X.html")
+			(fields
+				(field
+					(name "Footprint") "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm")
+				(field
+					(name "Datasheet") "http://www.ftdichip.com/Products/ICs/FT231X.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "femu-rescue")
+				(part "FT231XQ-Interface_USB")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "QFN*4x4mm*P0.5mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff3bfab")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "16")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "LDO")
+			(footprint "3rd-party:BGA4C40P2X2_84X84X60N")
+			(fields
+				(field
+					(name "Footprint") "3rd-party:BGA4C40P2X2_84X84X60N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "BGA4C40P2X2_84X84X60N")
+				(part "LDO")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff46a39")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A2")
+						)
+						(pin
+							(num "B1")
+						)
+						(pin
+							(num "B2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "USB1")
+			(value "USB-A-INSERT")
+			(footprint "bomu-usb-a-insert:USB_A_SOCKET_PCB_INSERT")
+			(fields
+				(field
+					(name "Footprint") "bomu-usb-a-insert:USB_A_SOCKET_PCB_INSERT")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "bomu-usb-a-insert")
+				(part "USB-A-INSERT")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff310f6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Y1")
+			(value "ECS-TXO-2016-33-400-TR")
+			(footprint "OSC_ECS-TXO-2016-33-400-TR")
+			(fields
+				(field
+					(name "MP") "ECS-TXO-2016-33-400-TR")
+				(field
+					(name "Footprint") "OSC_ECS-TXO-2016-33-400-TR")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "ECS-TXO-2016-33-400-TR")
+				(part "ECS-TXO-2016-33-400-TR")
+				(description "")
+			)
+			(property
+				(name "MP")
+				(value "ECS-TXO-2016-33-400-TR")
+			)
+			(property
+				(name "Sheetname")
+				(value "femu")
+			)
+			(property
+				(name "Sheetfile")
+				(value "femu.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "00000000-0000-0000-0000-00005ff42e23")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "2020-12-25_05-18-44")
+			(part "LRTB_R48G")
+			(footprints
+				(fp "LRTB")
+			)
+			(fields
+				(field
+					(name "Reference") "LED")
+				(field
+					(name "Value") "LRTB_R48G")
+				(field
+					(name "Footprint") "LRTB R48G_OSR")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "unspecified")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "unspecified")
+				)
+				(pin
+					(num "4")
+					(name "4")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "BGA4C40P2X2_84X84X60N")
+			(part "LDO")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "LDO")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "A1")
+					(name "IN")
+					(type "power_in")
+				)
+				(pin
+					(num "A2")
+					(name "OUT")
+					(type "power_out")
+				)
+				(pin
+					(num "B1")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "B2")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "ECS-TXO-2016-33-400-TR")
+			(part "ECS-TXO-2016-33-400-TR")
+			(fields
+				(field
+					(name "Reference") "Y")
+				(field
+					(name "Value") "ECS-TXO-2016-33-400-TR")
+				(field
+					(name "Footprint") "OSC_ECS-TXO-2016-33-400-TR")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "TRI-STATE")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "OUTPUT")
+					(type "output")
+				)
+				(pin
+					(num "4")
+					(name "VDD")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "ESP32-D2WD")
+			(part "ESP32-D2WD")
+			(description "Smd Ic Esp32-D2wd, Dual Core Mcu")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "ESP32-D2WD")
+				(field
+					(name "Footprint") "QFN35P500X500X90-49N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Smd Ic Esp32-D2wd, Dual Core Mcu")
+				(field
+					(name "PACKAGE") "VFQFN-48 Espressif Systems")
+				(field
+					(name "MF") "Espressif Systems")
+				(field
+					(name "STANDARD") "Manufacturer Recommendations")
+				(field
+					(name "PRICE") "None")
+				(field
+					(name "MP") "ESP32-D2WD")
+				(field
+					(name "PARTREV") "2.9")
+				(field
+					(name "AVAILABILITY") "Unavailable")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VDDA")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "LNA_IN")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "VDD3P3")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "VDD3P3")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "SENSOR_VP")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "SENSOR_CAPP")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "SENSOR_CAPN")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "SENSOR_VN")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "CHIP_PU")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "VDET_1")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "VDET_2")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "32K_XP")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "32K_XN")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "GPIO25")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "GPIO26")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "GPIO27")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "MTMS")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "MTDI")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "VDD3P3_RTC")
+					(type "power_in")
+				)
+				(pin
+					(num "20")
+					(name "MTCK")
+					(type "bidirectional")
+				)
+				(pin
+					(num "21")
+					(name "MTDO")
+					(type "bidirectional")
+				)
+				(pin
+					(num "22")
+					(name "GPIO2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "23")
+					(name "GPIO0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "24")
+					(name "GPIO4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "25")
+					(name "GPIO16")
+					(type "bidirectional")
+				)
+				(pin
+					(num "26")
+					(name "VDD_SDIO")
+					(type "power_in")
+				)
+				(pin
+					(num "27")
+					(name "GPIO17")
+					(type "bidirectional")
+				)
+				(pin
+					(num "28")
+					(name "SD_DATA_2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "29")
+					(name "SD_DATA_3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "30")
+					(name "SD_CMD")
+					(type "bidirectional")
+				)
+				(pin
+					(num "31")
+					(name "SD_CLK")
+					(type "bidirectional")
+				)
+				(pin
+					(num "32")
+					(name "SD_DATA_0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "33")
+					(name "SD_DATA_1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "34")
+					(name "GPIO5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "35")
+					(name "GPIO18")
+					(type "bidirectional")
+				)
+				(pin
+					(num "36")
+					(name "GPIO23")
+					(type "bidirectional")
+				)
+				(pin
+					(num "37")
+					(name "VDD3P3_CPU")
+					(type "power_in")
+				)
+				(pin
+					(num "38")
+					(name "GPIO19")
+					(type "bidirectional")
+				)
+				(pin
+					(num "39")
+					(name "GPIO22")
+					(type "bidirectional")
+				)
+				(pin
+					(num "40")
+					(name "U0RXD")
+					(type "bidirectional")
+				)
+				(pin
+					(num "41")
+					(name "U0TXD")
+					(type "bidirectional")
+				)
+				(pin
+					(num "42")
+					(name "GPIO21")
+					(type "bidirectional")
+				)
+				(pin
+					(num "43")
+					(name "VDDA")
+					(type "power_in")
+				)
+				(pin
+					(num "44")
+					(name "XTAL_N")
+					(type "output")
+				)
+				(pin
+					(num "45")
+					(name "XTAL_P")
+					(type "input")
+				)
+				(pin
+					(num "46")
+					(name "VDDA")
+					(type "power_in")
+				)
+				(pin
+					(num "47")
+					(name "CAP2")
+					(type "input")
+				)
+				(pin
+					(num "48")
+					(name "CAP1")
+					(type "input")
+				)
+				(pin
+					(num "49")
+					(name "GND/EXP")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "W3008")
+			(part "W3008")
+			(fields
+				(field
+					(name "Reference") "ANT")
+				(field
+					(name "Value") "W3008")
+				(field
+					(name "Footprint") "ANTENNA_W3008")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+				(field
+					(name "STANDARD") "Manufacturer recommendations")
+				(field
+					(name "MANUFACTURER") "PulseLarsen Antennas")
+			)
+			(pins
+				(pin
+					(num "FEED")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "G1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "G2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "bomu-usb-a-insert")
+			(part "USB-A-INSERT")
+			(fields
+				(field
+					(name "Reference") "USB")
+				(field
+					(name "Value") "USB-A-INSERT")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "DP")
+					(type "bidirectional")
+				)
+				(pin
+					(num "3")
+					(name "DM")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "VUSB")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "femu-rescue")
+			(part "C_Small-Device")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C_Small-Device")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "femu-rescue")
+			(part "FT231XQ-Interface_USB")
+			(footprints
+				(fp "QFN*4x4mm*P0.5mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "FT231XQ-Interface_USB")
+				(field
+					(name "Footprint") "Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "RXD")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "~{RI}")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "~{DSR}")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "~{DCD}")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "~{CTS}")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "CBUS2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "USBDP")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "USBDM")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "3V3OUT")
+					(type "power_out")
+				)
+				(pin
+					(num "11")
+					(name "~{RESET}")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "13")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "14")
+					(name "CBUS1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "CBUS0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "CBUS3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "TXD")
+					(type "output")
+				)
+				(pin
+					(num "18")
+					(name "~{DTR}")
+					(type "output")
+				)
+				(pin
+					(num "19")
+					(name "~{RTS}")
+					(type "output")
+				)
+				(pin
+					(num "20")
+					(name "VCCIO")
+					(type "power_in")
+				)
+				(pin
+					(num "21")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "femu-rescue")
+			(part "L-Device")
+			(footprints
+				(fp "Choke_*")
+				(fp "*Coil*")
+				(fp "Inductor_*")
+				(fp "L_*")
+			)
+			(fields
+				(field
+					(name "Reference") "L")
+				(field
+					(name "Value") "L-Device")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "femu-rescue")
+			(part "R_Small_US-Device")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R_Small_US-Device")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "2020-12-25_05-18-44")
+			(uri "${KIPRJMOD}/3rd-party/ul_LRTBR48G/KiCAD/2020-12-25_05-18-44/2020-12-25_05-18-44.lib")
+		)
+		(library
+			(logical "BGA4C40P2X2_84X84X60N")
+			(uri "${KIPRJMOD}/3rd-party/BGA4C40P2X2_84X84X60N.lib")
+		)
+		(library
+			(logical "ECS-TXO-2016-33-400-TR")
+			(uri "${KIPRJMOD}/3rd-party/ECS-TXO-2016-33-400-TR/ECS-TXO-2016-33-400-TR.lib")
+		)
+		(library
+			(logical "ESP32-D2WD")
+			(uri "${KIPRJMOD}/3rd-party/ESP32-D2WD/ESP32-D2WD.lib")
+		)
+		(library
+			(logical "W3008")
+			(uri "${KIPRJMOD}/3rd-party/W3008/W3008.lib")
+		)
+		(library
+			(logical "bomu-usb-a-insert")
+			(uri "${KIPRJMOD}/3rd-party/bomu-usb-a-insert.lib")
+		)
+		(library
+			(logical "femu-rescue")
+			(uri "${KIPRJMOD}/femu-rescue.lib")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+3.3V")
+			(class "Default")
+			(node
+				(ref "C11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C17")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C21")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C22")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C23")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C24")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "LED1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "VDDA_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "19")
+				(pinfunction "VDD3P3_RTC_19")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "37")
+				(pinfunction "VDD3P3_CPU_37")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "43")
+				(pinfunction "VDDA_43")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "46")
+				(pinfunction "VDDA_46")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "A2")
+				(pinfunction "OUT_A2")
+				(pintype "power_out")
+			)
+			(node
+				(ref "Y1")
+				(pin "1")
+				(pinfunction "TRI-STATE_1")
+				(pintype "input")
+			)
+			(node
+				(ref "Y1")
+				(pin "4")
+				(pinfunction "VDD_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "2")
+			(name "+5V")
+			(class "Default")
+			(node
+				(ref "C10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "12")
+				(pinfunction "VCC_12")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "A1")
+				(pinfunction "IN_A1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "B1")
+				(pinfunction "EN_B1")
+				(pintype "input")
+			)
+			(node
+				(ref "USB1")
+				(pin "4")
+				(pinfunction "VUSB_4")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "3")
+			(name "/BOOT_DTR")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "23")
+				(pinfunction "GPIO0_23")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "18")
+				(pinfunction "~{DTR}_18")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "4")
+			(name "/D+")
+			(class "Default")
+			(node
+				(ref "C7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "USB1")
+				(pin "2")
+				(pinfunction "DP_2")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "5")
+			(name "/D-")
+			(class "Default")
+			(node
+				(ref "C8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "USB1")
+				(pin "3")
+				(pinfunction "DM_3")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "6")
+			(name "/EN_RTS")
+			(class "Default")
+			(node
+				(ref "C25")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "CHIP_PU_9")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "19")
+				(pinfunction "~{RTS}_19")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "7")
+			(name "/IO4_G")
+			(class "Default")
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "24")
+				(pinfunction "GPIO4_24")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "8")
+			(name "/IO5_B")
+			(class "Default")
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "34")
+				(pinfunction "GPIO5_34")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "9")
+			(name "/IO27_R")
+			(class "Default")
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "16")
+				(pinfunction "GPIO27_16")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "10")
+			(name "/UART+")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "41")
+				(pinfunction "U0TXD_41")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "RXD_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "11")
+			(name "/UART-")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "40")
+				(pinfunction "U0RXD_40")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "17")
+				(pinfunction "TXD_17")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "12")
+			(name "/USB+")
+			(class "Default")
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "USBDP_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "13")
+			(name "/USB-")
+			(class "Default")
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "9")
+				(pinfunction "USBDM_9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "15")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "ANT1")
+				(pin "G1")
+				(pintype "passive")
+			)
+			(node
+				(ref "ANT1")
+				(pin "G2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C17")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C21")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C22")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C23")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C24")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C25")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C26")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "49")
+				(pinfunction "GND/EXP_49")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "13")
+				(pinfunction "GND_13")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "21")
+				(pinfunction "GND_21")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "B2")
+				(pinfunction "GND_B2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "USB1")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "Y1")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "16")
+			(name "Net-(ANT1-PadFEED)")
+			(class "Default")
+			(node
+				(ref "ANT1")
+				(pin "FEED")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "Net-(C26-Pad2)")
+			(class "Default")
+			(node
+				(ref "C26")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "VDD3P3_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "VDD3P3_4")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "18")
+			(name "Net-(LED1-Pad2)")
+			(class "Default")
+			(node
+				(ref "LED1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "Net-(LED1-Pad3)")
+			(class "Default")
+			(node
+				(ref "LED1")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "Net-(LED1-Pad4)")
+			(class "Default")
+			(node
+				(ref "LED1")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "Net-(U1-CAP1)")
+			(class "Default")
+			(node
+				(ref "C13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C19")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "48")
+				(pinfunction "CAP1_48")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "22")
+			(name "Net-(U1-CAP2)")
+			(class "Default")
+			(node
+				(ref "C19")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "47")
+				(pinfunction "CAP2_47")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "23")
+			(name "Net-(U1-LNA_IN)")
+			(class "Default")
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "LNA_IN_2")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "24")
+			(name "Net-(U1-SENSOR_CAPN)")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "SENSOR_CAPN_7")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "25")
+			(name "Net-(U1-SENSOR_CAPP)")
+			(class "Default")
+			(node
+				(ref "C20")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "SENSOR_CAPP_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "26")
+			(name "Net-(U1-SENSOR_VN)")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "SENSOR_VN_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "27")
+			(name "Net-(U1-SENSOR_VP)")
+			(class "Default")
+			(node
+				(ref "C20")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "SENSOR_VP_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "28")
+			(name "Net-(U1-XTAL_P)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "45")
+				(pinfunction "XTAL_P_45")
+				(pintype "input")
+			)
+			(node
+				(ref "Y1")
+				(pin "3")
+				(pinfunction "OUTPUT_3")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "29")
+			(name "Net-(U2-3V3OUT)")
+			(class "Default")
+			(node
+				(ref "C6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "10")
+				(pinfunction "3V3OUT_10")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U2")
+				(pin "11")
+				(pinfunction "~{RESET}_11")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "20")
+				(pinfunction "VCCIO_20")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "30")
+			(name "unconnected-(U1-32K_XN-Pad13)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "32K_XN_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "31")
+			(name "unconnected-(U1-32K_XP-Pad12)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "32K_XP_12")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "32")
+			(name "unconnected-(U1-GPIO2-Pad22)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "22")
+				(pinfunction "GPIO2_22")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "33")
+			(name "unconnected-(U1-GPIO16-Pad25)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "25")
+				(pinfunction "GPIO16_25")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "34")
+			(name "unconnected-(U1-GPIO17-Pad27)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "27")
+				(pinfunction "GPIO17_27")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "35")
+			(name "unconnected-(U1-GPIO18-Pad35)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "35")
+				(pinfunction "GPIO18_35")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "36")
+			(name "unconnected-(U1-GPIO19-Pad38)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "38")
+				(pinfunction "GPIO19_38")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "37")
+			(name "unconnected-(U1-GPIO21-Pad42)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "42")
+				(pinfunction "GPIO21_42")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "38")
+			(name "unconnected-(U1-GPIO22-Pad39)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "39")
+				(pinfunction "GPIO22_39")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "39")
+			(name "unconnected-(U1-GPIO23-Pad36)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "36")
+				(pinfunction "GPIO23_36")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "40")
+			(name "unconnected-(U1-GPIO25-Pad14)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "GPIO25_14")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "41")
+			(name "unconnected-(U1-GPIO26-Pad15)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "GPIO26_15")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "42")
+			(name "unconnected-(U1-MTCK-Pad20)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "20")
+				(pinfunction "MTCK_20")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "43")
+			(name "unconnected-(U1-MTDI-Pad18)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "18")
+				(pinfunction "MTDI_18")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "44")
+			(name "unconnected-(U1-MTDO-Pad21)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "21")
+				(pinfunction "MTDO_21")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "45")
+			(name "unconnected-(U1-MTMS-Pad17)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "17")
+				(pinfunction "MTMS_17")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "46")
+			(name "unconnected-(U1-SD_CLK-Pad31)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "31")
+				(pinfunction "SD_CLK_31")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "47")
+			(name "unconnected-(U1-SD_CMD-Pad30)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "30")
+				(pinfunction "SD_CMD_30")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "48")
+			(name "unconnected-(U1-SD_DATA_0-Pad32)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "32")
+				(pinfunction "SD_DATA_0_32")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "49")
+			(name "unconnected-(U1-SD_DATA_1-Pad33)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "33")
+				(pinfunction "SD_DATA_1_33")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "50")
+			(name "unconnected-(U1-SD_DATA_2-Pad28)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "28")
+				(pinfunction "SD_DATA_2_28")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "51")
+			(name "unconnected-(U1-SD_DATA_3-Pad29)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "29")
+				(pinfunction "SD_DATA_3_29")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "52")
+			(name "unconnected-(U1-VDD_SDIO-Pad26)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "26")
+				(pinfunction "VDD_SDIO_26")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "53")
+			(name "unconnected-(U1-VDET_1-Pad10)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "VDET_1_10")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "54")
+			(name "unconnected-(U1-VDET_2-Pad11)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "VDET_2_11")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "55")
+			(name "unconnected-(U1-XTAL_N-Pad44)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "44")
+				(pinfunction "XTAL_N_44")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "56")
+			(name "unconnected-(U2-CBUS0-Pad15)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "15")
+				(pinfunction "CBUS0_15")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "57")
+			(name "unconnected-(U2-CBUS1-Pad14)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "14")
+				(pinfunction "CBUS1_14")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "58")
+			(name "unconnected-(U2-CBUS2-Pad7)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "CBUS2_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "59")
+			(name "unconnected-(U2-CBUS3-Pad16)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "16")
+				(pinfunction "CBUS3_16")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "60")
+			(name "unconnected-(U2-~{CTS}-Pad6)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "~{CTS}_6")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "61")
+			(name "unconnected-(U2-~{DCD}-Pad5)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "~{DCD}_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "62")
+			(name "unconnected-(U2-~{DSR}-Pad4)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "~{DSR}_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "63")
+			(name "unconnected-(U2-~{RI}-Pad2)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "~{RI}_2")
+				(pintype "input")
+			)
+		)
+	)
+)

@@ -1,0 +1,50 @@
+### Footprint positions - created on 2026-12-21T17:30:10 ###
+### Printed by KiCad version 10.0.7
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val                     Package                                   PosX       PosY       Rot  Side
+C6        0.22uF                  C_0201_0603Metric                     138.5824  -100.5840   90.0000  bottom
+C7        47pF                    C_0201_0603Metric                     137.1346   -99.4664    0.0000  bottom
+C8        47pF                    C_0201_0603Metric                     136.2710  -100.5840   90.0000  bottom
+C9        10nF                    C_0201_0603Metric                     139.3952  -100.5586  -90.0000  bottom
+C10       2.2uF                   C_0402_1005Metric                     135.7376   -97.7392    0.0000  bottom
+C11       2.2uF                   C_0402_1005Metric                     135.7376   -99.5172    0.0000  bottom
+LED1      LRTB_R48G               LRTB_R48G                             138.9380   -98.6155  -90.0000  bottom
+R1        0                       R_0201_0603Metric                     138.0236  -100.5840   90.0000  bottom
+R2        27                      R_0201_0603Metric                     137.4648  -100.5840  -90.0000  bottom
+R3        27                      R_0201_0603Metric                     136.8552  -100.5840   90.0000  bottom
+R4        270                     R_01005_0402Metric                    137.6172   -98.1964    0.0000  bottom
+R5        270                     R_01005_0402Metric                    137.6172   -97.6630    0.0000  bottom
+R6        270                     R_01005_0402Metric                    137.6172   -98.8060    0.0000  bottom
+U3        LDO                     BGA4C40P2X2_84X84X60N                 135.5344   -98.6282  -90.0000  bottom
+USB1      USB-A-INSERT            USB_A_SOCKET_PCB_INSERT               131.0640   -96.9010    0.0000  bottom
+ANT1      W3008                   ANTENNA_W3008                         145.1600   -93.6752  180.0000  top
+C1        270PF                   C_01005_0402Metric                    127.3734   -94.9731   90.0000  top
+C2        C_Small                 C_0201_0603Metric                     134.7724   -94.4499  -90.0000  top
+C3        C_Small                 C_0201_0603Metric                     134.0256   -94.1324    0.0000  top
+C4        0.22uF                  C_0201_0603Metric                     139.3952   -99.6696  -90.0000  top
+C5        4.7uF                   C_0201_0603Metric                     139.3952  -100.9396   90.0000  top
+C12       0.1uF                   C_0201_0603Metric                     127.4064   -93.7260  -90.0000  top
+C13       10nF                    C_01005_0402Metric                    134.4422   -95.7326    0.0000  top
+C14       0.22uF                  C_01005_0402Metric                    130.3020   -94.3610    0.0000  top
+C15       2.2uF                   C_0201_0603Metric                     134.2390   -97.9170  180.0000  top
+C16       100pF                   C_0201_0603Metric                     134.2390   -97.2566  180.0000  top
+C17       0.22uF                  C_01005_0402Metric                    127.4064   -98.2472   90.0000  top
+C18       22uF                    C_0402_1005Metric                     130.4798   -93.0910  -90.0000  top
+C19       3.3nF                   C_01005_0402Metric                    133.9342   -96.4438  -90.0000  top
+C20       270PF                   C_01005_0402Metric                    127.3759   -96.1720   90.0000  top
+C21       0.22uF                  C_01005_0402Metric                    133.9850  -100.6602   90.0000  top
+C22       22uF                    C_0402_1005Metric                     131.3434   -93.0910  -90.0000  top
+C23       2.2uF                   C_0201_0603Metric                     132.2070   -93.0402  -135.0000  top
+C24       0.22uF                  C_01005_0402Metric                    134.2136   -95.3262  180.0000  top
+C25       0.22uF                  C_01005_0402Metric                    128.9050   -94.9960  180.0000  top
+C26       DNP                     C_01005_0402Metric                    131.5466   -94.3610  180.0000  top
+L1        L                       L_0201_0603Metric                     133.3119   -94.4499  -90.0000  top
+L2        L                       L_01005_0402Metric                    131.1910   -94.9960  180.0000  top
+R7        10K                     R_01005_0402Metric                    130.1242   -94.9960  180.0000  top
+R8        20K_(5%)                R_01005_0402Metric                    134.4422   -96.4438  -90.0000  top
+R9        0R                      R_0201_0603Metric                     142.0256   -94.1324  180.0000  top
+U1        ESP32-D2WD              QFN35P500X500X90-49N                  130.5560   -98.1710  -90.0000  top
+U2        FT231XQ                 QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm   136.9314   -99.4918    0.0000  top
+Y1        ECS-TXO-2016-33-400-TR  OSC_ECS-TXO-2016-33-400-TR            128.6510   -93.3958  -90.0000  top
+## End

@@ -1,0 +1,11 @@
+# KiCad per-user and generated files
+*.kicad_prl
+*-backups/
+fp-info-cache
+_autosave-*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+~*.lck
+# check workspace (scripts/check.sh recreates it)
+**/reports/work/
+**/reports/build_pcb.log
