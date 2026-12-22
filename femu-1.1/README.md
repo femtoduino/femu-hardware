@@ -65,9 +65,54 @@ The owner wants the shortest board that still works, and nothing published cover
 
 - **15 mm is not buildable with this layout.** A 2 mm shift puts ANT1's via ring into the FT231X's breakout vias, and C27 lands on C2. 18 mm is the shortest variant.
 - **Length label:** each board carries `L<length>` on the bottom silkscreen, in the free ground below the antenna notch. It is 0.8 mm high with a 0.15 mm stroke, which is PCBWay's minimum (help centre, 2019). KiCad's default 1.0 mm text is too big here, and FEMU 1.0's references are all hidden. The project's minimum text rule is now 0.8 mm / 0.15 mm, so DRC enforces it.
-- **The plan:** order a few lengths together, then measure each with a NanoVNA. Use a Wheeler cap (efficiency ≈ 1 − R_cap / R_free near resonance) and check RSSI at a fixed distance, alone and plugged in. Keep the shortest length that meets the range needed. A simulator sweep with a proxy antenna (kicad-em-fdtd) can show the trend first, but its efficiency numbers aren't trusted yet.
+- **The plan:** order a few lengths together, then measure each with a NanoVNA. Use a Wheeler cap (efficiency ≈ 1 − R_cap / R_free near resonance) and check RSSI at a fixed distance, alone and plugged in. Keep the shortest length that meets the range needed. The simulated sweep below shows the trend. Only measurement gives real numbers.
 
 **The deciding step:** with a VNA, measure S11 at the antenna side of R9 (fit a coax pigtail in place of R9), in each way the board is used: alone, in a laptop, in a hub or extension. Then set C27, R9 and C28 from those measurements.
+
+## Simulated length sweep (ranking only)
+
+In December 2026, kicad-em-fdtd (an FDTD solver) simulated each length as a bare board in free space. Its model of the W3008 isn't trusted yet, so a shunt-fed stand-in took the chip's place, tuned with 0.59 pF. The mesh was 0.1 mm around the antenna. Use the ratios between lengths, not the absolute values.
+
+**Bandwidth and resistance (no chip loss):**
+
+| Ground | Resonance | Resistance vs 31.5 mm | Q | Matched bandwidth vs 31.5 mm |
+|---|---|---|---|---|
+| 31.5 mm | 2.452 GHz | 1.00 | 162 | 1.00 |
+| 27 mm | 2.461 GHz | 1.22 | 193 | 0.84 |
+| 24 mm | 2.453 GHz | 1.30 | 211 | 0.77 |
+| 21 mm | 2.455 GHz | 1.43 | 228 | 0.71 |
+| 18 mm | 2.428 GHz | 1.45 | 239 | 0.67 |
+
+- Bandwidth falls steadily as the board gets shorter, with no sudden drop between 18 and 31.5 mm.
+- The largest share of the loss is at the long end: 31.5 to 24 mm costs about a quarter of the bandwidth.
+- With the same tuning, 18 mm resonates about 24 MHz lower than 31.5 mm. This is the same on both mesh sizes, so it's physical.
+- Resistance levels off from 21 to 18 mm, and the cause isn't known.
+
+**Radiation efficiency, 18 mm against 31.5 mm** (solver revision 10f44a4; 21, 24 and 27 mm weren't run for efficiency):
+
+| | 31.5 mm | 18 mm | 18 / 31.5 |
+|---|---|---|---|
+| No chip loss (copper, substrate and board resistors still modelled) | 57.9% | 34.5% | 0.60 (−2.2 dB) |
+| With about 1 Ω of loss in the chip | 26.9% | 12.6% | 0.47 (−3.3 dB) |
+
+- **The shorter board radiates less; it doesn't waste more.** Its radiation Q is about 2.5× higher, 694 against 278, while the other losses come out about the same (Q 364 against 386). That breakdown predicted the efficiencies without chip loss to within half a point.
+- **The chip's own loss widens the gap**, because it takes a larger share on the weaker radiator.
+- **In free space, −3.3 dB is roughly 30% less range** for the 18 mm board than the 31.5 mm one.
+
+**Checks on these numbers:**
+- **Finer mesh (0.07 mm):** the length ratios held within 7.5%. Absolute resistance moved up to 17%, which is why only the ratios are used.
+- **Larger simulation box (1.5×, 18 mm):** resistance moved 0.1% and bandwidth 0.6%.
+- **Longer runs (18 mm, stopping at 3×10⁻⁴ instead of 10⁻³):** resistance moved 0.3% and bandwidth 0.6%.
+- **Differently shaped stand-in (18 mm and 31.5 mm):** its ratios agreed within 4.4%.
+- **Port 0.05 mm wide instead of 0.212 mm, in the runs without chip loss:** efficiency changed by under 0.1% at both lengths. These pairs don't test the runs with chip loss.
+
+**Limits:**
+- **Bare board in free space:** not inside a USB socket, so not coupled to a host's ground and shell.
+- **A stand-in for the W3008,** with an assumed 1 Ω chip loss.
+- **R9 (0 Ω) modelled as a short:** a real 0201 part can add up to about 0.6 nH. That mainly affects the match.
+- **13 mm (FEMU 1.0) is not in the table:** its layout differs, and it is sensitive to the simulation box (resistance halves with a 1.5× box).
+
+**What this means for the plan:** the bandwidth curve has no knee between 18 and 31.5 mm, so the choice comes down to how much range is needed. Measured boards at the two ends and the middle (18, 24 and 31.5 mm) would show it. The NanoVNA measurements above are still the deciding step.
 
 ## Checks (`scripts/check.sh`)
 
